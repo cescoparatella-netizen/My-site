@@ -1,0 +1,271 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #dfd7be; 
+    color: #3b2d22;
+}
+
+
+.navbar-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: transparent;
+}
+.logo {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #4A3B32;
+}
+.nav-links a {
+    text-decoration: none;
+    color: #3b2d22;
+    margin: 0 10px;
+    font-size: 0.9rem;
+}
+.nav-links a.active {
+    font-weight: bold;
+    border-bottom: 2px solid #3b2d22;
+    padding-bottom: 2px;
+}
+.nav-icons span {
+    margin-left: 15px;
+    cursor: pointer;
+}
+
+
+.barra-aviso {
+    background-color: #2D4A22; 
+    color: white;
+    text-align: center;
+    padding: 8px 10px;
+    font-size: 0.8rem;
+}
+
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.titulo-pagina {
+    text-align: center;
+    margin-bottom: 30px;
+}
+.titulo-pagina h1 {
+    font-size: 2.5rem;
+    font-weight: normal;
+    color: #2b1a11;
+}
+.titulo-pagina p {
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 5px;
+}
+
+
+.filtros-container {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+.btn-filtro {
+    background-color: #5c4636;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+.btn-filtro.active {
+    background-color: #2b1a11;
+}
+
+
+.grid-produtos {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important; 
+    gap: 40px 30px; 
+    width: 100%;
+}
+
+.card-produto {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0; 
+}
+
+
+.img-container {
+    width: 100%;
+    height: 320px; 
+    border-radius: 12px; 
+    overflow: hidden; 
+    margin-bottom: 12px;
+}
+
+
+.img-container img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important; 
+    display: block;
+}
+
+
+.categoria {
+    font-size: 0.8rem;
+    color: #666;
+    margin-bottom: 4px;
+}
+.nome {
+    font-size: 0.95rem;
+    font-weight: normal;
+    color: #2b1a11;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+.preco-linha {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto; 
+}
+.preco {
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+.btn-carrinho2 {
+    background-color: #2b1a11;
+    color: white;
+    border: none;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    cursor: pointer;
+}
+
+
+@media (max-width: 900px) {
+    .grid-produtos {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+}
+@media (max-width: 600px) {
+    .grid-produtos {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+.rodape {
+    background-color: #5C4033; 
+    color: #EFE6D4;
+    padding: 40px 8% 20px 8%;
+    margin-top: 60px;
+}
+
+.rodape-conteudo {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    border-bottom: 1px solid rgba(239, 230, 212, 0.2);
+    padding-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.rodape-sobre {
+    max-width: 400px;
+}
+
+.rodape-sobre h3 {
+    margin-bottom: 15px;
+}
+
+.rodape-sobre p {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    opacity: 0.9;
+}
+
+
+.rodape-paletas {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.titulo-paleta {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    opacity: 0.7;
+}
+
+.linha-paleta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-size: 0.9rem;
+}
+
+.linha-paleta span {
+    min-width: 90px;
+}
+
+
+.cores-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+}
+
+.cor-circulo {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+.rodape-direitos {
+    text-align: center;
+    padding-top: 20px;
+    font-size: 0.75rem;
+    opacity: 0.6;
+}
+
+.btn-carrinho {
+    background-color: #dfd7be;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    white-space: nowrap;
+    margin-left: 15px;
+}
+
+.btn-login {
+    width: auto; 
+    padding: 12px;
+    background: #dfd7be;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}

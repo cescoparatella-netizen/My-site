@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>raízes - Criar Conta</title>
+    <link rel="stylesheet" href="loginstyle.css">
+</head>
+<body>
+
+  <header class="navbar-topo">
+        <div class="logo">🌱 raízes</div>
+        <nav class="nav-links">
+            <a href="index.html">início</a>
+            <a href="produtos.html">produtos</a>
+            <a href="Quemsomos.html">sobre</a>
+            <a href="contato.html">contato</a>
+        </nav>
+        <div class="icones">
+            <span>🔍</span>
+            <span><button class="btn-carrinho" onclick="location.href='carrinho.html'">🛒</button></span></span>
+            <span><button class="btn-login" onclick="location.href='login.html'">👤</button></span>
+        </div>
+    </header>
+
+    <div class="aviso-topo">
+        📢 ainda tô construindo isso aqui, mas já tem coisa boa, prometo
+    </div>
+
+    <main class="auth-container">
+        <div class="auth-card">
+            <h1 class="auth-title">Criar Conta</h1>
+            <p class="auth-subtitle">seja bem-vindo à raízes. preencha os dados abaixo para fazer parte.</p>
+
+            <form class="auth-form" onsubmit="return false;">
+                
+                <div class="input-group full-width">
+                    <label>Nome completo</label>
+                    <input type="text" placeholder="Seu nome completo">
+                </div>
+
+                <div class="input-group">
+                    <label>E-mail</label>
+                    <input type="email" placeholder="seuemail@exemplo.com">
+                </div>
+
+                <div class="input-group">
+                    <label>Senha</label>
+                    <input type="password" placeholder="Crie uma senha segura">
+                </div>
+
+        
+
+                <button class="btn-escuro auth-btn full-width">Cadastrar</button>
+            </form>
+
+            <div class="auth-footer-links">
+                <span>Já tem uma conta? <a href="#">Fazer login</a></span>
+            </div>
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <div class="rodape-conteudo">
+            <div class="rodape-sobre">
+                <h3>🌱raízes</h3>
+                <p>um projeto pequenininho feito com muito amor por uma pessoa só. ainda crescendo, mas já com alma. 🌱</p>
+            </div>
+            
+            <div class="rodape-paletas">
+                <p class="titulo-paleta">paletas usadas</p>
+                
+                <div class="linha-paleta">
+                    <span> Madeira </span>
+                    <div class="cores-grid">
+                        <div class="cor-circulo" style="background-color: #A0704C;"></div>
+                        <div class="cor-circulo" style="background-color: #DDA15E;"></div>
+                        <div class="cor-circulo" style="background-color: #FEFAE0;"></div>
+                        <div class="cor-circulo" style="background-color: #F4EAE1;"></div>
+                    </div>
+                </div>
+
+                <div class="linha-paleta">
+                    <span> Planta </span>
+                    <div class="cores-grid">
+                        <div class="cor-circulo" style="background-color: #283618;"></div>
+                        <div class="cor-circulo" style="background-color: #606C38;"></div>
+                        <div class="cor-circulo" style="background-color: #ADC178;"></div>
+                        <div class="cor-circulo" style="background-color: #DDE5B6;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="rodape-direitos">
+            <p>© 2026 raízes - feito em 3 dias com ☕ e muita vontade - ainda tem bugs, me avisa 😅</p>
+        </div>
+    </footer>
+
+
+</body>
+</html>
